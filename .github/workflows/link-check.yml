@@ -1,4 +1,4 @@
-name: Controllo link
+name: Link check
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
   pull_request:
     paths: ["**/*.md"]
   schedule:
-    - cron: "17 6 * * 1" # ogni lunedì
+    - cron: "17 6 * * 1" # every Monday
   workflow_dispatch:
 
 permissions:
@@ -19,17 +19,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Verifica link
+      - name: Check links
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
           args: --no-progress --exclude-path _templates --accept 200,206,429 './**/*.md'
           fail: ${{ github.event_name != 'schedule' }}
 
-      - name: Apri issue se ci sono link rotti (solo controllo programmato)
+      - name: Open an issue if links are broken (scheduled check only)
         if: github.event_name == 'schedule' && steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5
         with:
-          title: "Link rotti rilevati"
+          title: "Broken links detected"
           content-filepath: ./lychee/out.md
-          labels: link-rotti
+          labels: broken-links

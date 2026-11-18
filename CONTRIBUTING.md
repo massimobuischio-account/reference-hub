@@ -1,47 +1,49 @@
-# Come contribuire
+# How to contribute
 
-## Aggiungere una voce
+## Adding an entry
 
-1. Individua la categoria (cartella) e il file tematico più adatto.
-2. Aggiungi la voce **in ordine alfabetico** nella sezione giusta, con questo formato:
+1. Find the category (folder) and the most suitable topic file.
+2. Add the entry **in alphabetical order** in the right section, using this format:
 
    ```markdown
-   - [Nome risorsa](https://url) — Breve descrizione in una riga. `tag1` `tag2`
+   - [Resource name](https://url) — One-line description. `tag1` `tag2`
    ```
 
-3. Usa sempre `https://` e l'URL canonico (senza parametri di tracciamento come `utm_*`).
-4. Descrizione: una riga, in italiano, scritta con parole tue; spiega *a cosa serve*.
-5. Tag: da 1 a 3, scelti dall'elenco sotto quando possibile.
+3. Always use `https://` and the canonical URL (without tracking parameters such as `utm_*`).
+4. Description: one line, in English, in your own words; explain *what it is for*.
+5. Tags: 1 to 3, chosen from the list below when possible.
 
-## Tag standard
+## Standard tags
 
-| Tag | Significato |
-|-----|-------------|
-| `gratuito` | Uso gratuito senza limitazioni significative |
-| `freemium` | Piano gratuito con funzioni a pagamento |
-| `a-pagamento` | Richiede abbonamento o licenza |
-| `open-source` | Codice sorgente disponibile |
-| `api` | Offre un'API programmatica |
-| `ai` | Legato a intelligenza artificiale / machine learning |
-| `dati` | Fornisce o elabora dataset |
-| `design` | Pertinente a design e visual |
-| `accademico` | Orientato alla ricerca accademica |
+| Tag | Meaning |
+|-----|---------|
+| `free` | Free to use without significant limitations |
+| `freemium` | Free plan with paid features |
+| `paid` | Requires a subscription or license |
+| `open-source` | Source code available |
+| `api` | Offers a programmatic API |
+| `ai` | Related to artificial intelligence / machine learning |
+| `data` | Provides or processes datasets |
+| `design` | Relevant to design and visuals |
+| `creative` | Useful for image, motion, sound, writing, or other making |
+| `news` | Reports current events, criticism, or a regular briefing |
+| `academic` | Oriented toward academic research |
 
-## Creare una nuova categoria o sottocategoria
+## Creating a new category or subcategory
 
-- **Sottocategoria**: copia `_templates/sottocategoria.md` nella cartella della categoria, rinominalo in `kebab-case.md` e aggiungi il link nel `README.md` della categoria.
-- **Categoria**: crea una cartella `NN-nome-categoria/` (numero progressivo a due cifre), copia `_templates/categoria-README.md` come `README.md` e aggiungi la riga nella tabella del `README.md` principale.
+- **Subcategory**: copy `_templates/subcategory.md` into the category folder, rename it to `kebab-case.md`, and add the link in the category `README.md`.
+- **Category**: create a folder `NN-category-name/` (two-digit sequential number), copy `_templates/category-README.md` as `README.md`, and add the row to the table in the main `README.md`.
 
-## Rimuovere o archiviare una voce
+## Removing or archiving an entry
 
-- Link morto senza alternative: rimuovi la voce e annotalo in `CHANGELOG.md`.
-- Risorsa non più mantenuta ma ancora utile: spostala nella sezione `## Archiviate` del file, con la nota `(non più mantenuta)`.
+- Dead link with no alternative: remove the entry and note it in `CHANGELOG.md`.
+- Resource no longer maintained but still useful: move it to the `## Archived` section of the file, with the note `(no longer maintained)`.
 
-## Convenzioni dei commit
+## Commit conventions
 
 ```
-add(categoria): nome risorsa
-update(categoria): cosa cambia
-remove(categoria): nome risorsa — motivo
-docs: modifiche a README/CONTRIBUTING
+add(category): resource name
+update(category): what changes
+remove(category): resource name — reason
+docs: changes to README/CONTRIBUTING
 ```

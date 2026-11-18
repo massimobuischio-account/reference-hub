@@ -1,14 +1,14 @@
-## Cosa cambia
+## What changes
 
-- [ ] Nuova voce
-- [ ] Modifica / correzione
-- [ ] Rimozione
-- [ ] Nuova categoria o sottocategoria
+- [ ] New entry
+- [ ] Edit / correction
+- [ ] Removal
+- [ ] New category or subcategory
 
 ## Checklist
 
-- [ ] Formato `- [Nome](https://url) — Descrizione. \`tag\`` rispettato
-- [ ] Ordine alfabetico nella sezione
-- [ ] URL canonico, senza parametri di tracciamento
-- [ ] Nessun duplicato (cercato nel repository)
-- [ ] `CHANGELOG.md` aggiornato se si tratta di rimozioni o nuove categorie
+- [ ] Format `- [Name](https://url) — Description. \`tag\`` followed
+- [ ] Alphabetical order within the section
+- [ ] Canonical URL, without tracking parameters
+- [ ] No duplicate (searched in the repository)
+- [ ] `CHANGELOG.md` updated for removals or new categories

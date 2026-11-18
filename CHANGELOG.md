@@ -1,13 +1,22 @@
 # Changelog
 
-Registro delle modifiche rilevanti (nuove categorie, rimozioni, riorganizzazioni).
-Le singole aggiunte di link non serve annotarle qui: bastano i messaggi di commit.
+Record of notable changes (new categories, removals, reorganizations).
+Individual link additions do not need to be noted here: commit messages are enough.
 
-## [Non rilasciato]
+## [Unreleased]
+
+### Changed
+- Reoriented the hub toward creative practice: design, image, motion, sound, and writing, alongside research and development.
+- Renumbered categories so news and inspiration sit with the tools, and benchmarks close the index.
+
+### Added
+- Category 02 News, split into tech publications and creative publications.
+- Tools for creative production and generative work.
+- Visual-reference collections, open cultural collections, and courses for design and creative coding.
 
 ## 2026-11-17
 
-### Aggiunto
-- Struttura iniziale con 6 categorie: strumenti, benchmark, archivi e dataset, letteratura e paper, ispirazione, apprendimento.
-- Template per categorie e sottocategorie.
-- GitHub Action per il controllo settimanale dei link.
+### Added
+- Initial structure with 6 categories: tools, benchmarks, archives and datasets, literature and papers, inspiration, learning.
+- Templates for categories and subcategories.
+- GitHub Action for weekly link checking.
