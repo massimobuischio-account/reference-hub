@@ -8,6 +8,7 @@ Showcases, curated lists, and communities. News publications are in [News](../02
 
 - [Awesome](https://github.com/sindresorhus/awesome) — Index of "awesome" lists on GitHub. `open-source`
 - [GitHub Topics](https://github.com/topics) — Repositories grouped by topic. `free`
+- [minitools.design](https://minitools.design/) — Directory of small design utilities for backgrounds, mockups, type, and image effects. `design`
 
 ## Discovery
 
