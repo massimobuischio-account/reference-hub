@@ -19,6 +19,7 @@ Galleries of interfaces, patterns, typography, and color.
 - [Lapa Ninja](https://www.lapa.ninja/) — Gallery of landing-page designs, with screenshots and filters for browsing interface ideas. `freemium` `design`
 - [Mobbin](https://mobbin.com/) — Library of screens from real apps. `freemium` `design`
 - [One Page Love](https://onepagelove.com/) — Gallery of one-page websites, with sections, typefaces, and templates. `free` `design`
+- [Recent](https://recent.design/) — Curated feed of interface and product design, with galleries of websites, launch videos, app screenshots, icons, and social images. `design`
 - [Refero](https://refero.design/) — Interface references collected from real products. `freemium` `design`
 - [SiteInspire](https://www.siteinspire.com/) — Curated websites, filterable by style. `free` `design`
 
